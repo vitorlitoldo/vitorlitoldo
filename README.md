@@ -6,7 +6,6 @@ Busco **estágio em desenvolvimento web / full-stack** (Sorocaba, híbrido ou re
 ## O que já fiz
 - 🛠️ Comprecar (desde 2025): tarefas pontuais em um sistema web PHP/Laravel, como painel de banners, ordenação da busca de veículos e correções
 - 👨‍🏫 Instrutor de informática na Direta Cursos: explico coisas técnicas de forma simples
-- 🎮 Unesp (PIBIC): jogos 2D em C# com Unity, incluindo recriações de Pacman e Tetris
 
 ## Tecnologias
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
@@ -15,10 +14,9 @@ Busco **estágio em desenvolvimento web / full-stack** (Sorocaba, híbrido ou re
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 
 ## Estudando agora
-JavaScript, SQL e React, com cursos da DIO e do Curso em Vídeo.
+JavaScript, SQL e React.
 
 ## Contato
 [LinkedIn](https://www.linkedin.com/in/vitorlitoldo/) · vitorlitoldo.dev@gmail.com
